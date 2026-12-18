@@ -1,0 +1,20 @@
+   ___  _  _   _   ___ ___     _   ___ _____   ___ _    ___ ___
+  / __|| || | /_\ | _ \   \   /_\ / __| _ \ \ / / |  |_ _/ __|
+  \__ \| __ |/ _ \|   / |) | / _ \ (__|   /\ V /| |__ | | (__
+  |___/|_||_/_/ \_\_|_\___/ /_/ \_\___|_|_\ |_| |____|___\___|   top plate  FINAL
+
+Material : 5 mm opal (milky) white acrylic, Ø78 mm, key notch at the top (fits the SHARD v1.0 bezel)
+Designs  : 1_CIRCUIT    logo as a chip with circuit traces and vias running to the rim
+           2_PORTAL     nested rings with offset gaps, chevrons and dots, REFLECTIQ under the logo
+           3_LOGO_ONLY  CreatED logo only, centred (44 mm wide)
+
+Each folder:
+  *_LASER_mirrored.svg  -> send this to the laser. Red hairline = CUT, black fill = ENGRAVE.
+                           Engraving is mirrored: engrave the BACK face (the side facing the LEDs)
+                           so the front stays smooth and the artwork glows through.
+  *_front_view.svg      -> how it reads from the front (do not laser this one).
+  SHARD_Acrylic_5mm_CUT.dxf -> cut outline only, if your shop wants DXF.
+  preview_off.png / preview_lit.png
+
+Laser tips: import at 1:1 (mm). Engrave first, then cut. ~0.2-0.3 mm deep engraving.
+Thinnest lines are 0.3 mm - use a fine engrave interval (0.05-0.08 mm) so they stay crisp.
