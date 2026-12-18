@@ -2,13 +2,6 @@
 
 <img src="05_Documentation/images/reflectiq_logo.svg" alt="ReflectIQ" width="360">
 
-```
-   ____  _   _    _    ____  ____
-  / ___|| | | |  / \  |  _ \|  _ \       a glowing night-safety beacon
-  \___ \| |_| | / _ \ | |_) | | | |      for school bags, by ReflectIQ
-   ___) |  _  |/ ___ \|  _ <| |_| |
-  |____/|_| |_/_/   \_\_| \_\____/       ESP32-S3  ·  16 × WS2812B  ·  1S LiPo
-```
 
 **SHARD** is a small, rechargeable, 3D-printed light beacon that clips to a school bag and glows when it gets dark, so that drivers notice the person carrying it much earlier.
 It is also a complete hands-on maker kit: students solder the PCB, assemble the case, flash the firmware and control it from their phone.
