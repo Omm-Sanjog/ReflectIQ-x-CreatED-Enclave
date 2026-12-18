@@ -1,0 +1,55 @@
+** Drc report for SHARD_v3.1.kicad_pcb **
+** Created on 2026-12-18 01:23:27 **
+
+** Found 15 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(78.0400 mm, 99.8500 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(104.6000 mm, 96.5000 mm): Footprint D1
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(128.5000 mm, 112.5000 mm): Footprint J2
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(100.0000 mm, 115.5000 mm): Footprint C1
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(96.0000 mm, 94.5000 mm): Footprint F1
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(123.7500 mm, 100.0000 mm): Footprint U1
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(100.0000 mm, 128.5000 mm): Footprint J3
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(122.0000 mm, 112.4000 mm): Footprint C2
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(117.0000 mm, 87.0000 mm): Footprint J4
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(100.0000 mm, 100.0000 mm): Footprint MH
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(102.0400 mm, 104.0000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(106.0000 mm, 87.5000 mm): Footprint R1
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(75.4254 mm, 82.7927 mm): Footprint LED1
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(114.5000 mm, 112.4000 mm): Footprint R2
+[lib_footprint_issues]: The current configuration does not include the library 'SHARD_v3'.
+    Local override; Severity: warning
+    @(86.0000 mm, 86.0000 mm): Footprint R3
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

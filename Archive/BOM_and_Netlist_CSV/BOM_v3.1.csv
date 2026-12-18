@@ -1,0 +1,24 @@
+Ref,Qty,Part,Value / spec,Footprint (SHARD_v3.pretty),Where to buy,Approx price (Rs),Notes
+U1,1,ESP32-S3 Super Mini (HW-747),23.5 x 18 mm  2 x 9 pins,ESP32-S3_SuperMini_Berg_2x9_P2.54_15.24,https://www.indianhobbycenter.com/products/esp32-s3-supermini-development-board-with-wifi-and-bluetooth-hw-747,469,USB-C towards the right wall. Ring on GPIO4  LDR on GPIO5
+-,2,Female berg strip 1x40 (cut 2 x 9 pins),2.54 mm  8.5 mm tall,-,https://www.indianhobbycenter.com/products/2-54mm-1x40-pin-female-single-row-header-strip,12,ESP sits on these
+-,1,Male berg strip 1x40,2.54 mm,-,https://www.indianhobbycenter.com/products/1x40-pin-2-54mm-pitch-male-berg-strip-break-away-header-straight,10,2 x 9 pins for the ESP + 4 single pins for U2 (plastic removed)
+U2,1,Type-C 5V 2A charge + boost module,25 x 20 mm  pads B+ B- 5V GND (K unused),TypeC_5V2A_Charge_Boost_Module_25x20,https://www.indianhobbycenter.com/products/type-c-usb-5v-2a-battery-power-bank-charging-discharging-boost-module,79,Mounted on 4 pins over the printed 3 mm spacer
+J1,1,Screw terminal 2-pin (KF301 / PBT),5.08 mm pitch,TerminalBlock_2P_P5.08mm,any local shop / Robu (KF301-2P 5.08),5-10,BATTERY: left (square) = +  right = -
+J2,1,JST-XH 2-pin male header + plug,B2B-XH-A 2.50 mm,JST_XH_B2B-XH-A_1x02_P2.50,https://www.indianhobbycenter.com/products/2-pin-jst-xh-2515-rmc-male-connector-2-54mm-pitch-1-pc,2,ROCKER SWITCH
+J3,1,JST-XH 3-pin male header + plug,B3B-XH-A 2.50 mm,JST_XH_B3B-XH-A_1x03_P2.50,https://www.indianhobbycenter.com/products/3-pin-jst-xh-2515-rmc-male-connector-2-54mm-pitch-1-pc,2,LED RING: 1 = 5V  2 = DIN  3 = GND
+J4,1,JST-XH 2-pin male header + plug,B2B-XH-A 2.50 mm,JST_XH_B2B-XH-A_1x02_P2.50,https://www.indianhobbycenter.com/products/2-pin-jst-xh-2515-rmc-male-connector-2-54mm-pitch-1-pc,2,LDR (raw 2-pin  no polarity)
+-,3,JST-XH female housings + crimps (or ready pigtails),2/3/2-pin,-,same listings,-,Pre-crimped XH pigtails save time
+R1,1,Resistor 10k 1/4 W,LDR pull-down,R_Axial_P7.62mm_Horizontal,https://www.indianhobbycenter.com/products/10k-ohm-carbon-film-resistors-0-25-watt-tolerance-5,6,
+R2,1,Resistor 330R 1/4 W,ring data series,R_Axial_P7.62mm_Horizontal,https://www.indianhobbycenter.com/products/330e-ohm-resistor-film-resistors-0-25-watt-tolerance-5,6,
+R3,1,Resistor 220R 1/4 W,user LED series,R_Axial_P7.62mm_Horizontal,https://www.indianhobbycenter.com/products/220e-ohm-resistor-film-resistors-0-25-watt-tolerance-5,6,~6 mA from GPIO7 (red/yellow LED)
+LED1,1,LED 5 mm 2-leg (your colour),diffused recommended,LED_D5.0mm_EdgeBend_145deg,any shop,2,Long leg (anode) = round pad. Bend 90 deg into the side window
+C1,1,Electrolytic 470 uF 16 V,radial 8 mm  max 12 mm tall,CP_Radial_D8.0mm_P3.50mm,https://www.indianhobbycenter.com/products/470uf-16v-electrolytic-capacitor,6,5 V rail bulk cap (+ on square pad)
+C2,1,Ceramic 100 nF (104),2.54 mm pitch,C_Disc_P2.54mm,any shop,1,At the ESP 5 V pin
+D1,1,Schottky 1N5822,3 A 40 V  DO-201AD  standing,D_DO-201AD_P5.08mm_Vertical,https://www.indianhobbycenter.com/products/1n5822-schottky-barrier-diode,10,Reverse-battery protection with F1. Band (cathode) on the square pad
+F1,1,PTC resettable fuse 1.85 A hold (RXEF185 / MF-R185),radial 5.1 mm,Fuse_PTC_Radial_P5.10mm,Robu / local (not on IHC),10-20,1.6 A (RXEF160) also OK
+LDR,1,LDR 5 mm (GL5528),raw 2-pin,on wires to J4,https://www.indianhobbycenter.com/products/ldr-light-dependent-resistor-5mm,5,Push into the side window  hot glue
+RING,1,WS2812B ring 16 LEDs,68 / 54 mm,-,https://www.indianhobbycenter.com/products/16bit-ws2812b-5050-rgb-led-built-in-full-color-driving-lights-circular-development-board,99,
+SW,1,KCD11 rocker SPST,15 x 10 mm,-,local / IHC,9,
+BAT,1,1S LiPo,max 50 x 34 x 10 mm,-,Amazon,-,Bare wires into the screw terminal
+-,4,M3 x 6 self-tapping screw + M3 washer,,-,local,-,PCB to posts
+PCB,1,SHARD PCB v3.1,2-layer FR-4 1.6 mm  dia 73 mm,-,Gerbers/SHARD_v3.1_Gerbers_for_JLCPCB.zip,-,
